@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../OllamaMobile.Cli/OllamaMobile.Cli.csproj" />
+  <Project Path="OllamaMobile.Core.vcxproj" Id="ddb5283d-c989-45a5-93b9-65fe90d42656" />
+</Solution>

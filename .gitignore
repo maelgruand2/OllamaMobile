@@ -1,0 +1,48 @@
+# Build directories (CMake, MSVC, .NET)
+build/
+bin/
+obj/
+x64/
+Release/
+Debug/
+OllamaMobile.Core/OllamaMo.*/
+OllamaMobile.Core/x64/
+Testing/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Visual Studio / Rider / VS Code artifacts
+.vs/
+*.user
+*.suo
+*.tlog
+*.lastbuildstate
+*.recipe
+*.ilk
+*.pdb
+*.obj
+*.lib
+*.exp
+*.dll
+*.exe
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Model weights & large binaries
+*.gguf
+*.ggml
+*.safetensors
+*.onnx
+*.pt
+*.pth
+
+# OS & logs
+Thumbs.db
+Desktop.ini
+*.log
